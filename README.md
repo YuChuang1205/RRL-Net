@@ -129,21 +129,21 @@ If you find this repo helpful, please give us a 🤩**star**🤩. Please conside
 
 BibTeX reference is as follows:
 ```
-@misc{yu2024relationalrepresentationlearningnetwork,
-      title={Relational Representation Learning Network for Cross-Spectral Image Patch Matching}, 
-      author={Chuang Yu and Yunpeng Liu and Jinmiao Zhao and Dou Quan and Zelin Shi},
-      year={2024},
-      eprint={2403.11751},
-      archivePrefix={arXiv},
-      primaryClass={cs.CV},
-      url={https://arxiv.org/abs/2403.11751}, 
+@article{yu2026relational,
+  title={Relational representation learning network for cross-spectral image patch matching},
+  author={Yu, Chuang and Liu, Yunpeng and Zhao, Jinmiao and Quan, Dou and Shi, Zelin and Yue, Xiangyu},
+  journal={Information Fusion},
+  volume={127},
+  pages={103749},
+  year={2026},
+  publisher={Elsevier}
 }
 ```
-
+<!-- 
 word reference is as follows:
 ```
 Chuang Yu, Yunpeng Liu, Jinmiao Zhao, Dou Quan and Zelin Shi. Relational Representation Learning Network for Cross-Spectral Image Patch Matching. arXiv preprint arXiv:2403.11751, 2024.
-```
+``` -->
 
 ## Other link
 
